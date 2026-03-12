@@ -1,0 +1,35 @@
+# # DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+# PassengerAppRoot "/home1/spireeta/backend"
+# PassengerBaseURI "/api"
+# PassengerNodejs "/home1/spireeta/nodevenv/backend/18/bin/node"
+# PassengerAppType node
+# PassengerStartupFile index.js
+# # DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END
+# # DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION BEGIN
+# <IfModule Litespeed>
+# SetEnv ATLAS_URI mongodb+srv://infospireeta:9zuFHGeSha9hSDiF@cluster0.wji2v.mongodb.net/spireeta?retryWrites=true&w=majority&appName=Cluster0
+# SetEnv PORT 5000
+# SetEnv SECRET_KEY SPIREETA_SECRET_KEY_dJKvdt5f4v9Rm
+# SetEnv SUPERADMIN_EMAIL hr@spireeta.com
+# SetEnv ADMIN_PORTAL_URL https://spireeta.com/
+# SetEnv NEXT_PUBLIC_BACKEND_UR https://spireeta.com/api
+# </IfModule>
+# # DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION END
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+PassengerAppRoot "/home1/spireeta/backend"
+PassengerBaseURI "/api"
+PassengerNodejs "/home1/spireeta/nodevenv/backend/18/bin/node"
+PassengerAppType node
+PassengerStartupFile index.js
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END
+
+# DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION BEGIN
+<IfModule Litespeed>
+SetEnv ATLAS_URI mongodb+srv://infospireeta:9zuFHGeSha9hSDiF@cluster0.wji2v.mongodb.net/spireeta?retryWrites=true&w=majority&appName=Cluster0
+SetEnv PORT 5000
+SetEnv SECRET_KEY SPIREETA_SECRET_KEY_dJKvdt5f4v9Rm
+SetEnv SUPERADMIN_EMAIL hr@spireeta.com
+SetEnv ADMIN_PORTAL_URL https://spireeta.com
+SetEnv NEXT_PUBLIC_BACKEND_URL https://spireeta.com/api
+</IfModule>
+# DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION END
